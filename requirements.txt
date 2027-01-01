@@ -1,0 +1,4 @@
+# Add extra Python packages needed beyond PySpark and pandas, e.g.:
+# matplotlib
+# seaborn
+# scikit-learn

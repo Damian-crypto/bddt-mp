@@ -1,0 +1,12 @@
+services:
+  jupyter:
+    build: .
+    container_name: bddt-pyspark
+    ports:
+      - "8888:8888" # JupyterLab
+      - "4040:4040" # Spark Web UI
+    volumes:
+      - .:/home/jovyan/work
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - JUPYTER_TOKEN=bddt
